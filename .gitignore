@@ -1,0 +1,25 @@
+# Nextflow
+.nextflow/
+.nextflow.*
+**/work/
+**/results/
+
+# Logs
+*.log
+*.log.*
+*.out
+*.err
+
+# Conteneurs
+*.sif
+
+# Données
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.fq.gz
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.bcf
